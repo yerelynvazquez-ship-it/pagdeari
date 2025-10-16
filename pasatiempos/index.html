@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>Pasatiempos de Yerelin</title>
+  <link rel="stylesheet" href="./CSS/boxeo.css">
+</head>
+<body>
+  <header>
+    <nav>
+      <ul>
+        <li><a href="#">Inicio</a></li>
+      </ul>
+      <a class="donate" href="#">Contacto</a>
+    </nav>
+  </header>
+
+  <main>
+    <h1>Pasatiempos de Yerelin</h1>
+    <p>Haz clic en cada pasatiempo para ver por qué me apasiona.</p>
+
+    <div class="grid">
+      <div class="card" onclick="mostrarDescripcion('boxeo')">🥊 Boxeo</div>
+      <div class="card" onclick="mostrarDescripcion('musica')">🎵 Música</div>
+      <div class="card" onclick="mostrarDescripcion('lectura')">📚 Lectura</div>
+      <div class="card" onclick="mostrarDescripcion('peliculas')">🎬 Películas</div>
+    </div>
+
+    <div id="descripcion" class="descripcion"></div>
+  </main>
+
+  <script>
+    function mostrarDescripcion(pasatiempo) {
+      const descripciones = {
+        boxeo: "🥊 El boxeo me da fuerza, disciplina y enfoque. Me encanta entrenar y superar mis límites.",
+        musica: "🎵 La música me acompaña en cada momento. Me inspira, me relaja y me llena de energía.",
+        lectura: "📚 Leer me permite viajar sin moverme. Me fascinan los libros de historia y ciencia ficción.",
+        peliculas: "🎬 Ver películas es mi escape. Me gustan las historias que me hacen reír, llorar o pensar."
+      };
+
+      const contenedor = document.getElementById("descripcion");
+      contenedor.innerHTML = `<p>${descripciones[pasatiempo]}</p>`;
+      contenedor.classList.add("visible");
+    }
+  </script>
+</body>
+</html>

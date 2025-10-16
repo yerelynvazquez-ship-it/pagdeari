@@ -1,0 +1,129 @@
+/* Fuente moderna y reinicio básico */
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:wght@400;700&display=swap');
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Montserrat', sans-serif;
+  background: linear-gradient(to right, #ff6f91, #ff9671);
+  color: #fff;
+  min-height: 100vh;
+}
+
+/* Encabezado y navegación */
+header {
+  background-color: rgba(0, 0, 0, 0.3);
+  padding: 1em 2em;
+}
+
+nav {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+nav ul {
+  list-style: none;
+  display: flex;
+  gap: 1.5em;
+}
+
+nav a {
+  color: #fff;
+  text-decoration: none;
+  font-weight: bold;
+  transition: color 0.3s;
+}
+
+nav a:hover {
+  color: #ffe5ec;
+}
+
+.donate {
+  background-color: #fff;
+  color: #ff6f91;
+  padding: 0.5em 1em;
+  border-radius: 20px;
+  font-weight: bold;
+  text-decoration: none;
+}
+
+/* Contenido principal */
+main {
+  padding: 3em 2em;
+  text-align: center;
+}
+
+h1 {
+  font-size: 2.5em;
+  margin-bottom: 0.5em;
+}
+
+p {
+  font-size: 1.2em;
+  margin-bottom: 2em;
+}
+
+/* Tarjetas de pasatiempos */
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 2em;
+  margin-top: 2em;
+}
+
+.card {
+  background-color: rgba(255, 255, 255, 0.2);
+  padding: 2em;
+  border-radius: 15px;
+  font-size: 1.2em;
+  transition: transform 0.3s, background-color 0.3s;
+}
+
+.card:hover {
+  transform: scale(1.05);
+  background-color: rgba(255, 255, 255, 0.3);
+}
+
+.card a {
+  color: #fff;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+/* Imágenes */
+img {
+  max-width: 100%;
+  border-radius: 15px;
+  margin-top: 1em;
+}
+
+/* Listas */
+ul {
+  list-style: none;
+  padding: 0;
+}
+
+ul li {
+  background-color: rgba(255, 255, 255, 0.2);
+  margin: 0.5em auto;
+  padding: 0.7em;
+  border-radius: 10px;
+  width: 60%;
+  font-weight: bold;
+}
+
+/* Citas */
+blockquote {
+  font-style: italic;
+  background-color: rgba(255, 255, 255, 0.2);
+  padding: 1em;
+  border-left: 5px solid #fff;
+  margin: 2em auto;
+  width: 80%;
+  border-radius: 10px;
+}
